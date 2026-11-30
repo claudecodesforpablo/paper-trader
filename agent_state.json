@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 10374,
-  "tokens_out": 6183,
+  "tokens_in": 14515,
+  "tokens_out": 8134,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -107,6 +107,41 @@
       "symbol": "NVDA",
       "aktion": "hold",
       "begruendung": "Keine Position. NVDA liegt -29,9 % im Monat, unter SMA30 (182,62) und ziemlich genau auf SMA10 (150,47). Der RSI von 38,1 ist nicht extrem überverkauft. Nach dem Tief von 125,65 mit schneller Erholung auf 165 bewegt sich",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:51",
+      "symbol": "GLD",
+      "aktion": "hold",
+      "begruendung": "Position bei 333,16 eröffnet, aktuell 332,36 (-0,26 %), also praktisch auf dem Einstand. RSI 22,6 ist extrem überverkauft, und der Kurs stabilisiert sich seit dem Tief von 322,98 in einer kleinen Spanne (325 bis 335). De",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:51",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. Der Kurs von 58.722 liegt exakt auf dem 30-Tage-Tief (58.708) bei -24 % im Monat, unter SMA10 (60.093) und SMA30 (67.373). Der RSI von 27,8 ist überverkauft, aber ein Boden ist nicht bestätigt, denn die S",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:51",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. ETH bei 1.630,58 knapp über dem 30-Tage-Tief (1.619,5), -27,6 % im Monat, unter SMA10 (1.676) und SMA30 (1.913). Der RSI von 28,7 ist überverkauft, aber die Schlusskurse fallen stetig (1.721 auf 1.630). E",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:51",
+      "symbol": "TSLA",
+      "aktion": "hold",
+      "begruendung": "Position bei 407,79 eröffnet, aktuell 406,36 (-0,34 %), also praktisch auf dem Einstand. Der Trend ist klar positiv (+14,5 % in 30 Tagen, +5,8 % in 7 Tagen), der Kurs liegt deutlich über SMA10 (382,10) und SMA30 (384,26)",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:51",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "Keine Position. NVDA liegt -29,8 % im Monat, unter SMA30 (182,63) und fast genau auf SMA10 (150,5). Der RSI von 38,2 ist nicht extrem überverkauft. Nach dem Tief von 125,65 und der schnellen Erholung bewegt sich der Kurs",
       "ausgefuehrt": "nichts getan"
     }
   ],

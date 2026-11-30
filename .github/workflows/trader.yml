@@ -1,0 +1,48 @@
+name: trader
+
+on:
+  schedule:
+    # alle Zeiten UTC. 15:07, 17:07, 19:07 liegen in den US-Börsenzeiten (Aktien),
+    # die anderen Läufe sind nur für Krypto (Bitcoin/Ethereum).
+    - cron: "7 7,11,15,17,19,23 * * *"
+  workflow_dispatch:   # Knopf "Run workflow" zum manuellen Starten
+
+permissions:
+  contents: write      # damit das Excel-Log zurück ins Repo gespeichert werden kann
+
+concurrency:
+  group: trader
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pakete installieren
+        run: pip install requests openpyxl
+
+      - name: Trading-Lauf
+        run: python agent.py --once
+        env:
+          ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+
+      - name: Log speichern
+        if: always()
+        run: |
+          git config user.name "trader-bot"
+          git config user.email "trader-bot@users.noreply.github.com"
+          git add trading_log.xlsx agent_state.json decisions.jsonl 2>/dev/null || true
+          git commit -m "Lauf $(date -u +'%Y-%m-%d %H:%M UTC')" || echo "nichts zu speichern"
+          git pull --rebase || true
+          git push || true

@@ -1,0 +1,114 @@
+{
+  "started": "2026-11-30T17:16:54.330221",
+  "start_equity": 100000.0,
+  "tokens_in": 10374,
+  "tokens_out": 6183,
+  "history": [
+    {
+      "zeit": "2026-11-30 17:17",
+      "symbol": "GLD",
+      "aktion": "buy",
+      "begruendung": "RSI 22,8 ist extrem überverkauft, der Kurs (333,14) liegt nur knapp über dem 30-Tage-Tief von 322,98 und hat sich in den letzten 5 Tagen zwischen 325 und 334 stabilisiert (höheres Tief nach 322,98). Der Abverkauf von -12",
+      "ausgefuehrt": "Kauf filled"
+    },
+    {
+      "zeit": "2026-11-30 17:17",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "RSI 28,4 ist überverkauft, aber der Kurs (59.129) klebt direkt am 30-Tage-Tief (58.818) und liegt -23,8 % im Monat. Die letzten Schlusskurse zeigen keine Bodenbildung, sondern ein anhaltendes Abrutschen unter SMA10 (60.1",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:17",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "ETH hat -27,3 % in 30 Tagen verloren, RSI 29,2, Kurs 1.637 knapp über dem 30-Tage-Tief 1.619,5 und unter SMA10 (1.677). Die Erholungsversuche wurden jedes Mal verkauft (Tageswerte fallen seit 1.721 stetig). Kein Bodensig",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:17",
+      "symbol": "TSLA",
+      "aktion": "buy",
+      "begruendung": "Klarer Aufwärtstrend: +15 % in 30 Tagen, +6,3 % in 7 Tagen, Kurs 407,65 über SMA10 (382,28) und SMA30 (384,32), nahe am 30-Tage-Hoch (407,76) – Ausbruch. RSI 60 ist noch nicht überhitzt. Nachrichten stützen: CLSA hebt Ku",
+      "ausgefuehrt": "Kauf filled"
+    },
+    {
+      "zeit": "2026-11-30 17:17",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "NVDA ist -30 % im Monat und liegt klar unter SMA30 (182,61), RSI 38 ist nicht extrem überverkauft. Das Tief 125,65 mit sofortiger Erholung auf 165 war volatil, der Kurs bewegt sich seitdem aber seitwärts um 150 ohne Tren",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:20",
+      "symbol": "GLD",
+      "aktion": "hold",
+      "begruendung": "Position vor wenigen Minuten bei 333,16 eröffnet, aktuell 333,53 (+0,12 %). Der RSI von 22,9 ist extrem überverkauft, und der Kurs hat sich nach dem Tief von 322,98 zwischen 325 und 334 stabilisiert (höheres Tief, 5 Tage",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:20",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. RSI 28,7 ist überverkauft, aber der Kurs (59.123) klebt am 30-Tage-Tief (58.818) und liegt -23,6 % im Monat. Er bleibt unter SMA10 (60.138) und SMA30 (67.388). Die letzten Schlusskurse zeigen ein langsame",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:20",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. ETH liegt -27,1 % im Monat, der RSI ist mit 29,5 überverkauft, und der Kurs (1.638) steht knapp über dem 30-Tage-Tief (1.619,5). Er liegt unter SMA10 (1.677) und SMA30 (1.913). Die Schlusskurse fallen sei",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:20",
+      "symbol": "TSLA",
+      "aktion": "hold",
+      "begruendung": "Position erst vor Minuten bei 407,79 eröffnet, aktuell 408,27 (+0,1 %). Der Trend ist klar positiv: +15,2 % in 30 Tagen, +6,5 % in 7 Tagen, Kurs deutlich über SMA10 (382,36) und SMA30 (384,35) und am 30-Tage-Hoch (408,59",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:20",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "Keine Position. NVDA liegt -29,8 % im Monat, klar unter SMA30 (182,63) und ungefähr auf SMA10 (150,5). Der RSI von 38,2 ist nicht extrem überverkauft. Nach dem Tief von 125,65 und der schnellen Erholung bewegt sich der K",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:38",
+      "symbol": "GLD",
+      "aktion": "hold",
+      "begruendung": "Die Position wurde vor kurzem bei 333,16 eröffnet und liegt mit Kurs 332,56 bei -0,22 %, also praktisch auf dem Einstand. Der RSI von 22,6 ist extrem überverkauft, und der Kurs hält sich seit dem Tief von 322,98 in einer",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:38",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. Der Kurs von 58.793 liegt knapp unter dem 30-Tage-Tief (58.818) bei -24 % im Monat, deutlich unter SMA10 (60.110) und SMA30 (67.379). Der RSI von 28,1 ist überverkauft, aber ein Tief ist nicht bestätigt, ",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:38",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. ETH liegt bei 1.628 knapp über dem 30-Tage-Tief (1.619,5), -27 % im Monat, unter SMA10 (1.676) und SMA30 (1.913). Der RSI von 29,0 ist überverkauft, aber die Schlusskurse fallen stetig (1.721 auf 1.634), ",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:38",
+      "symbol": "TSLA",
+      "aktion": "hold",
+      "begruendung": "Die Position wurde vor Minuten bei 407,79 eröffnet und liegt bei -0,19 %. Der Trend ist klar positiv (+14,8 % in 30 Tagen, +6,2 % in 7 Tagen), der Kurs von 406,91 liegt deutlich über SMA10 (382,23) und SMA30 (384,31) und",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-11-30 17:38",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "Keine Position. NVDA liegt -29,9 % im Monat, unter SMA30 (182,62) und ziemlich genau auf SMA10 (150,47). Der RSI von 38,1 ist nicht extrem überverkauft. Nach dem Tief von 125,65 mit schneller Erholung auf 165 bewegt sich",
+      "ausgefuehrt": "nichts getan"
+    }
+  ],
+  "trades_today": 0
+}

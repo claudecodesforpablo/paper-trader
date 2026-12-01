@@ -85,16 +85,18 @@ def now():
 
 def tg_send(text):
     """Schickt eine Nachricht an dein Handy (Telegram). Ohne Token passiert nichts."""
-    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
-    if not token or not chat:
+    token, chats = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chats:
         return
-    try:
-        r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
-                          json={"chat_id": chat, "text": text[:4000]}, timeout=15)
-        if r.status_code >= 400:
-            print(f"Telegram-Fehler {r.status_code}: {r.text[:200]}")
-    except Exception as e:
-        print(f"Telegram nicht erreichbar: {e}")
+    # TELEGRAM_CHAT_ID darf mehrere Empfänger enthalten, getrennt durch Komma (Personen, Gruppen, Kanäle)
+    for chat in [c.strip() for c in chats.split(",") if c.strip()]:
+        try:
+            r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                              json={"chat_id": chat, "text": text[:4000]}, timeout=15)
+            if r.status_code >= 400:
+                print(f"Telegram-Fehler bei {chat}: {r.status_code} {r.text[:200]}")
+        except Exception as e:
+            print(f"Telegram nicht erreichbar ({chat}): {e}")
 
 
 def telegram_setup():
@@ -103,13 +105,22 @@ def telegram_setup():
     if not token:
         sys.exit("TELEGRAM_BOT_TOKEN fehlt in der .env")
     r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", timeout=15).json()
-    chats = {u["message"]["chat"]["id"] for u in r.get("result", []) if "message" in u}
+    chats = {}
+    for u in r.get("result", []):
+        m = u.get("message") or u.get("channel_post") or u.get("my_chat_member")
+        if m and "chat" in m:
+            c = m["chat"]
+            chats[c["id"]] = c.get("title") or c.get("username") or c.get("first_name") or "?"
     if not chats:
-        sys.exit("Keine Nachricht gefunden. Schreib deinem Bot in Telegram 'hallo' und starte den Befehl nochmal.")
-    chat = sorted(chats)[-1]
-    print(f"Deine Chat-ID: {chat}  -> in der .env als TELEGRAM_CHAT_ID={chat} eintragen")
-    os.environ["TELEGRAM_CHAT_ID"] = str(chat)
-    tg_send("✅ Trading-Bot verbunden. Ab jetzt kommen hier alle Trades.")
+        sys.exit("Keine Nachricht gefunden. Schreib deinem Bot (oder poste in deiner Gruppe/deinem Kanal) "
+                 "etwas und starte den Befehl nochmal.")
+    print("Gefundene Chats:")
+    for cid, name in chats.items():
+        print(f"  {cid}   ({name})")
+    print("Trag die gewünschten IDs in die .env ein, mehrere getrennt durch Komma, z.B. "
+          "TELEGRAM_CHAT_ID=123456,-1001234567890")
+    os.environ["TELEGRAM_CHAT_ID"] = ",".join(str(c) for c in chats)
+    tg_send("✅ Trading-Bot verbunden. Ab jetzt kommen hier die Trades.")
 
 
 def maybe_daily_summary(state, equity, positions_list, marktsicht):
@@ -639,6 +650,9 @@ def run_cycle(alp, state, claude=ask_claude):
     for m in PENDING_MSGS:
         tg_send(m)
     PENDING_MSGS.clear()
+    if os.environ.get("TELEGRAM_HEARTBEAT", "1") == "1":  # in der Testphase: nach jedem Lauf kurz melden
+        tg_send(f"✅ Lauf {now()[-5:]} Uhr: {', '.join(trade_notes) or 'nichts getan'}\n"
+                f"Equity {equity:,.2f} $ ({equity - state['start_equity']:+,.2f} $ seit Start)")
     maybe_daily_summary(state, equity, positions_list, marktsicht)
     save_state(state)
     print(f"Equity {equity:,.2f} $ | Aktionen: {', '.join(trade_notes) or 'keine'}")

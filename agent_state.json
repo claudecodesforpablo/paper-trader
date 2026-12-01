@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 14515,
-  "tokens_out": 8134,
+  "tokens_in": 17392,
+  "tokens_out": 9942,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -143,7 +143,21 @@
       "aktion": "hold",
       "begruendung": "Keine Position. NVDA liegt -29,8 % im Monat, unter SMA30 (182,63) und fast genau auf SMA10 (150,5). Der RSI von 38,2 ist nicht extrem überverkauft. Nach dem Tief von 125,65 und der schnellen Erholung bewegt sich der Kurs",
       "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-01 08:42",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. BTC steht bei 60.570 knapp über der SMA10 (60.224) und deutlich unter der SMA30 (66.812). Das 30-Tage-Tief von 58.818 wurde zwar gehalten, der Kurs pendelt aber seit Tagen in einer engen Spanne von etwa 5",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-01 08:42",
+      "symbol": "ETH/USD",
+      "aktion": "buy",
+      "begruendung": "Ich ändere meine Meinung gegenüber gestern (Hold), weil sich erste Stabilisierungszeichen zeigen. ETH liegt bei 1.701 und damit über der SMA10 (1.681). Der RSI ist von 28,7 auf 36,6 gestiegen. Die Schlusskurse bilden höh",
+      "ausgefuehrt": "Kauf filled"
     }
   ],
-  "trades_today": 0
+  "trades_today": 1
 }

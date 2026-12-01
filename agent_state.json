@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 25135,
-  "tokens_out": 15929,
+  "tokens_in": 29011,
+  "tokens_out": 18497,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -227,7 +227,44 @@
       "aktion": "buy",
       "begruendung": "Ich ändere meine Meinung gegenüber gestern (Hold), weil sich die Lage verbessert hat. Der Kurs von 157,01 liegt jetzt klar über der SMA10 (150,8), der RSI ist von 38,2 auf 44,9 gestiegen. Die Schlusskurse bilden seit dem",
       "ausgefuehrt": "Kauf filled"
+    },
+    {
+      "zeit": "2026-12-01 20:46",
+      "symbol": "GLD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 7,9 % vom Equity) steht bei -0,64 % praktisch auf Einstand (Einstieg 333,16, Kurs 331,02). Der RSI von 25,1 ist stark überverkauft. Der Kurs liegt knapp über dem 30-Tage-Tief von 322,98 und bewegt sich ",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-01 20:46",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. BTC steht bei 60.750 knapp über SMA10 (60.236) und weit unter SMA30 (66.816). Der RSI von 35,1 ist nicht extrem überverkauft. Der Kurs pendelt seit Tagen in einer engen Spanne von etwa 59.300-61.200. Ohne",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-01 20:46",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 4,9 % vom Equity) wurde erst heute früh bei 1.700,5 gekauft und steht bei -0,6 %. Der Kurs von 1.690 liegt über SMA10 (1.680), der RSI bei 35,2 deutet auf eine Stabilisierung hin. Der Abstand zur SMA30 ",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-01 20:46",
+      "symbol": "TSLA",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 15,5 % vom Equity) liegt bei +3,44 %. Der Trend ist stark: +12,6 % in 7 Tagen, Kurs am 30-Tage-Hoch (421,8), deutlich über SMA10 (387,0) und SMA30 (386,3). Dazu kommt das CLSA-Kursziel von 520 $. Der RS",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-01 20:46",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 7 % vom Equity) wurde erst vor kurzem bei 157,04 gekauft und steht bei +0,18 %. Der Kurs von 157,3 liegt klar über SMA10 (150,8), der RSI von 45 steigt, und es gibt viele positive Nachrichten (Infrastru",
+      "ausgefuehrt": "nichts getan"
     }
   ],
-  "trades_today": 2
+  "trades_today": 0,
+  "last_summary": "2026-12-01",
+  "equity_last_summary": 100431.59
 }

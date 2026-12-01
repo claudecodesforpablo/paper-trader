@@ -306,28 +306,49 @@ Gib für JEDES übergebene Symbol genau eine Entscheidung zurück.""".format(
 
 
 def ask_claude(payload, state):
-    r = requests.post(
-        "https://api.anthropic.com/v1/messages",
-        headers={"x-api-key": os.environ["ANTHROPIC_API_KEY"],
-                 "anthropic-version": "2023-06-01", "content-type": "application/json"},
-        json={"model": MODEL, "max_tokens": 3000, "system": SYSTEM_PROMPT,
-              "messages": [{"role": "user", "content": json.dumps(payload, ensure_ascii=False)}]},
-        timeout=180)
-    if r.status_code >= 400:
-        raise RuntimeError(f"Claude-API {r.status_code}: {r.text[:300]}")
-    data = r.json()
-    usage = data.get("usage", {})
-    state["tokens_in"] += usage.get("input_tokens", 0)
-    state["tokens_out"] += usage.get("output_tokens", 0)
-    text = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text")
-    return parse_json(text)
+    """Fragt Claude; bei kaputtem JSON bis zu 3 Versuche mit Hinweis auf das Format."""
+    messages = [{"role": "user", "content": json.dumps(payload, ensure_ascii=False)}]
+    last_err = None
+    for attempt in range(3):
+        r = requests.post(
+            "https://api.anthropic.com/v1/messages",
+            headers={"x-api-key": os.environ["ANTHROPIC_API_KEY"],
+                     "anthropic-version": "2023-06-01", "content-type": "application/json"},
+            json={"model": MODEL, "max_tokens": 6000, "system": SYSTEM_PROMPT,
+                  "messages": messages},
+            timeout=180)
+        if r.status_code >= 400:
+            raise RuntimeError(f"Claude-API {r.status_code}: {r.text[:300]}")
+        data = r.json()
+        usage = data.get("usage", {})
+        state["tokens_in"] += usage.get("input_tokens", 0)
+        state["tokens_out"] += usage.get("output_tokens", 0)
+        text = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text")
+        try:
+            return parse_json(text)
+        except Exception as e:
+            last_err = e
+            print(f"JSON-Fehler (Versuch {attempt + 1}/3): {e}")
+            messages = [messages[0],
+                        {"role": "assistant", "content": text[:4000]},
+                        {"role": "user", "content": "Dein JSON war ungültig (" + str(e)[:120] +
+                         "). Antworte NUR mit einem gültigen JSON-Objekt im verlangten Format, "
+                         "ohne Text davor oder danach, ohne Zeilenumbrüche in Strings, "
+                         "ohne doppelte Anführungszeichen innerhalb von Texten, Begründungen kurz halten."}]
+    raise ValueError(f"Claude lieferte 3x kaputtes JSON: {last_err}")
 
 
 def parse_json(text):
     a, b = text.find("{"), text.rfind("}")
     if a < 0 or b < 0:
         raise ValueError(f"Keine JSON-Antwort von Claude: {text[:200]}")
-    return json.loads(text[a:b + 1])
+    raw = text[a:b + 1]
+    try:
+        return json.loads(raw, strict=False)
+    except json.JSONDecodeError:
+        import re
+        fixed = re.sub(r",\s*([}\]])", r"\1", raw)  # überflüssige Kommas vor } oder ]
+        return json.loads(fixed, strict=False)
 
 
 # --------------------------------------------------------------------------

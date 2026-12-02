@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 31952,
-  "tokens_out": 20011,
+  "tokens_in": 36191,
+  "tokens_out": 22866,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -275,6 +275,41 @@
       "symbol": "ETH/USD",
       "aktion": "hold",
       "begruendung": "Die Position (ca. 4,8 % vom Equity, Einstieg 1.700,5) steht bei -1,55 %. Der Kurs von 1.674 liegt knapp über der SMA10 (1.672,9), der 1-Tages-Trend ist mit +0,95 % positiv, der RSI von 37,7 ist leicht gestiegen. Die Posi",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-02 16:45",
+      "symbol": "GLD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 8 % vom Equity) steht bei +0,29 % praktisch auf Einstand (Einstieg 333,16, Kurs 334,15). Der RSI von 29,8 ist überverkauft, und der Kurs liegt mit 331,67 knapp über der SMA10 (+3,5 % in 7 Tagen). Er ist",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-02 16:45",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. Der Kurs von 59.335 liegt leicht unter der SMA10 (59.944) und rund 10 % unter der SMA30 (66.202). Der Trend ist klar abwärts (-22,6 % in 30 Tagen), der RSI von 33,9 ist noch nicht extrem. Der Kurs steht n",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-02 16:45",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 4,8 % vom Equity, Einstieg 1.700,5) steht bei -2,68 %, der Kurs von 1.655 liegt etwas unter der SMA10 (1.670,8). Der Trend ist schwach (-26,4 % in 30 Tagen, weit unter der SMA30 von 1.873,8), der RSI vo",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-02 16:45",
+      "symbol": "TSLA",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 15,5 % vom Equity) liegt bei +3,82 % (Einstieg 407,79, Kurs 423,4). Der Trend ist stark: +22,3 % in 7 Tagen, Kurs am 30-Tage-Hoch (424,86) und deutlich über SMA10 (391,7) und SMA30 (388,1). Der RSI von ",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-02 16:45",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 6,7 % vom Equity) steht bei -4,15 % (Einstieg 157,04, Kurs 150,53). Der Kurs fiel heute um 4 %, vermutlich wegen der DOJ-Vorladung im Chip-Schmuggel-Verfahren. Das ist ein echtes Nachrichtenrisiko. Der ",
       "ausgefuehrt": "nichts getan"
     }
   ],

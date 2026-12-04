@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 42034,
-  "tokens_out": 25324,
+  "tokens_in": 46222,
+  "tokens_out": 28173,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -339,9 +339,44 @@
       "aktion": "hold",
       "begruendung": "Keine Position, der Stop-Loss wurde gestern ausgelöst. Der Kurs von 1.557,6 liegt etwa 5 % unter der SMA10 (1.646) und 15 % unter der SMA30 (1.822) und knapp über dem 30-Tage-Tief (1.542,8). Der 1-Tages-Trend ist mit -4,",
       "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-04 20:41",
+      "symbol": "GLD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 8,4 % vom Equity) liegt bei +3,96 % (Einstieg 333,16, Kurs 346,4). Der Kurs ist über der SMA10 (333,1) zurückgekommen, bleibt aber unter der SMA30 (352,8). Der 30-Tage-Trend ist mit -6,1 % noch negativ,",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-04 20:41",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. Der Kurs von 49.100 liegt rund 15 % unter der SMA10 (57.998) und 24 % unter der SMA30 (64.325). Er steht auf dem 30-Tage-Tief (49.187), der Tagesverlust beträgt -6,76 %. Der RSI von 22,2 ist stark überver",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-04 20:41",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position, der Stop-Loss wurde vor kurzem ausgelöst. Der Kurs von 1.556,7 liegt etwa 5 % unter der SMA10 (1.647) und 15 % unter der SMA30 (1.822) und knapp über dem 30-Tage-Tief (1.550,4). Der Trend ist mit -36 % in",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-04 20:41",
+      "symbol": "TSLA",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 15,3 % vom Equity) liegt bei +1,19 % (Einstieg 407,79, Kurs 412,6). Der Trend bleibt intakt: +10 % in 30 Tagen, Kurs über SMA10 (399,7) und SMA30 (390,6), RSI 57,3 ohne Überhitzung. Heute gab es einen R",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-04 20:41",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "Keine Position, der Stop-Loss wurde heute ausgelöst. Der Kurs von 139,5 ist heute um 7,3 % gefallen und liegt weit unter der SMA10 (149,7) und der SMA30 (173,7), der 30-Tage-Trend beträgt -34 %. Die Nachrichten sind bela",
+      "ausgefuehrt": "nichts getan"
     }
   ],
-  "trades_today": 1,
-  "last_summary": "2026-12-01",
-  "equity_last_summary": 100431.59
+  "trades_today": 0,
+  "last_summary": "2026-12-04",
+  "equity_last_summary": 99171.13
 }

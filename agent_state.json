@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 39110,
-  "tokens_out": 23963,
+  "tokens_in": 42034,
+  "tokens_out": 25324,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -324,6 +324,20 @@
       "symbol": "ETH/USD",
       "aktion": "hold",
       "begruendung": "Keine Position mehr, da heute der Stop-Loss ausgelöst wurde. Der Kurs von 1.523,5 liegt rund 8 % unter der SMA10 (1.651) und 18 % unter der SMA30 (1.849) und ist mit 1.525,6 praktisch am 30-Tage-Tief. Der RSI von 26,8 is",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-04 09:44",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. Der Kurs von 50.600 liegt rund 13 % unter der SMA10 (58.149) und 21 % unter der SMA30 (64.375). Er steht praktisch auf dem 30-Tage-Tief (50.692). Die letzten beiden Schlusskurse (52.754 und 50.692) zeigen",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-04 09:44",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position, der Stop-Loss wurde gestern ausgelöst. Der Kurs von 1.557,6 liegt etwa 5 % unter der SMA10 (1.646) und 15 % unter der SMA30 (1.822) und knapp über dem 30-Tage-Tief (1.542,8). Der 1-Tages-Trend ist mit -4,",
       "ausgefuehrt": "nichts getan"
     }
   ],

@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 55013,
-  "tokens_out": 32612,
+  "tokens_in": 57948,
+  "tokens_out": 33741,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -415,6 +415,20 @@
       "symbol": "ETH/USD",
       "aktion": "hold",
       "begruendung": "Keine Position. ETH ist mit 1.319 um 6,1 % am Tag gefallen und liegt 17 % unter der SMA10 (1.597) und 26 % unter der SMA30 (1.787). Der RSI von 14,0 ist stark überverkauft, aber die Schlusskurse (1.611, 1.413, 1.327) zei",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-06 17:19",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 5 % vom Equity) liegt mit +4,63 % im Plus (Einstieg 44.562,61, Kurs 46.627,5). Meine Rebound-These aus dem extremen RSI scheint sich zu bestätigen: RSI stieg von 11,6 auf 20,6, und der Kurs hat das 30-T",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-06 17:19",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. ETH ist mit 1.452 um 9,08 % gestiegen und hat das 30-Tage-Tief (1.328) hinter sich gelassen, der RSI ist mit 26,3 noch überverkauft. Der Kurs liegt aber 8 % unter der SMA10 (1.573) und 18 % unter der SMA3",
       "ausgefuehrt": "nichts getan"
     }
   ],

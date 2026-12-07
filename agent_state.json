@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 60882,
-  "tokens_out": 35074,
+  "tokens_in": 65094,
+  "tokens_out": 38422,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -444,9 +444,44 @@
       "aktion": "hold",
       "begruendung": "Keine Position. ETH liegt bei 1.436 nach +8 % am Tag, der RSI von 24,4 ist noch überverkauft, aber der Kurs liegt 8,6 % unter der SMA10 (1.572) und 18 % unter der SMA30 (1.761). Das 30-Tage-Tief von 1.328 hat gehalten, b",
       "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-07 21:43",
+      "symbol": "GLD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 8,5 % vom Equity) liegt bei +3,99 % (Einstieg 333,16, Kurs 346,45). Gold hat sich seit dem 30-Tage-Tief von 322,98 erholt und liegt über der SMA10 (335,46). Die SMA30 (352,11) ist noch nicht zurückerobe",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-07 21:43",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 5,3 % vom Equity) liegt bei +7,12 % (Einstieg 44.562,61, Kurs 47.736). Meine Rebound-These aus dem extrem überverkauften Bereich bestätigt sich: Das 30-Tage-Tief von 43.021 hat gehalten, der RSI ist von",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-07 21:43",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. ETH liegt bei 1.456,65 (+2 % am Tag, -12 % in 7 Tagen) und hat das 30-Tage-Tief von 1.328 verteidigt. Der RSI von 28,2 ist noch überverkauft, aber der Kurs liegt 6 % unter der SMA10 (1.551) und 16 % unter",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-07 21:43",
+      "symbol": "TSLA",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 13,8 % vom Equity) liegt bei -9,74 % (Einstieg 407,79, Kurs 368,07) und damit knapp vor dem automatischen Stop-Loss bei ca. 367. Der Kurs ist an einem Tag um 10,3 % gefallen, in den Nachrichten steht da",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-07 21:43",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "Keine Position. NVDA liegt bei 130,08 und ist in 30 Tagen um 38 % gefallen, in 7 Tagen um 13 %. Der Kurs steht 13 % unter der SMA10 (150,07) und 24 % unter der SMA30 (171,00). Die Schlusskurse fallen in den letzten Tagen",
+      "ausgefuehrt": "nichts getan"
     }
   ],
-  "trades_today": 1,
-  "last_summary": "2026-12-04",
-  "equity_last_summary": 99171.13
+  "trades_today": 0,
+  "last_summary": "2026-12-07",
+  "equity_last_summary": 97858.07
 }

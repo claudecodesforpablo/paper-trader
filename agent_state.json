@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 68032,
-  "tokens_out": 40248,
+  "tokens_in": 71006,
+  "tokens_out": 42085,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -493,9 +493,23 @@
       "aktion": "buy",
       "begruendung": "Keine Position bisher. ETH hat das 30-Tage-Tief von 1.328 klar verteidigt und konsolidiert seit drei Tagen bei ca. 1.430-1.442 (Schlusskurse 1.430,82, 1.441,87, 1.441,80). Das ist ein höheres Tief statt neuer Tiefs. Der ",
       "ausgefuehrt": "Kauf filled"
+    },
+    {
+      "zeit": "2026-12-08 23:21",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 5,3 % vom Equity) liegt bei +6,44 % (Einstieg 44.562,61, Kurs 47.431). Die Rebound-These aus dem überverkauften Bereich geht bisher auf: Das 30-Tage-Tief von 43.021 hat gehalten, und die letzten drei Sc",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-08 23:21",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 3,9 % vom Equity) wurde erst kürzlich bei 1.442,26 gekauft und liegt bei -0,64 % (Kurs 1.432,98), also praktisch auf Einstand. Die These ist unverändert: Das 30-Tage-Tief von 1.328 hat gehalten, und die",
+      "ausgefuehrt": "nichts getan"
     }
   ],
-  "trades_today": 1,
-  "last_summary": "2026-12-07",
-  "equity_last_summary": 97858.07
+  "trades_today": 0,
+  "last_summary": "2026-12-08",
+  "equity_last_summary": 97579.24
 }

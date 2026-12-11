@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 76936,
-  "tokens_out": 45766,
+  "tokens_in": 79914,
+  "tokens_out": 47061,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -534,6 +534,20 @@
       "symbol": "ETH/USD",
       "aktion": "hold",
       "begruendung": "Die Position (ca. 4 % vom Equity) liegt bei +3,31 % (Einstieg 1.442,26, Kurs 1.490). Das 30-Tage-Tief von 1.328 hat gehalten, und die Schlusskurse steigen: von 1.430,82 über 1.441,87 und 1.427,90 auf 1.509,99 und zuletzt",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-11 01:00",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 5,3 % vom Equity) liegt bei +5,13 % (Einstieg 44.562,61, Kurs 46.847), nach +11,5 % gestern also ein Teil der Gewinne zurückgegeben. Der Tagesverlust von -7 % ist hoch, aber der Kurs liegt noch deutlich",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-11 01:00",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 4 % vom Equity) liegt bei +0,53 % (Einstieg 1.442,26, Kurs 1.449,92), also praktisch auf Einstand. Gestern erreichte ETH 1.510, heute gab der Kurs wieder um 4,1 % nach. Das 30-Tage-Tief von 1.328 hält u",
       "ausgefuehrt": "nichts getan"
     }
   ],

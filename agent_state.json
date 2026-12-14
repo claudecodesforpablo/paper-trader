@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 88887,
-  "tokens_out": 51298,
+  "tokens_in": 91891,
+  "tokens_out": 53039,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -590,6 +590,20 @@
       "symbol": "ETH/USD",
       "aktion": "hold",
       "begruendung": "ETH steht bei 1.486,52 (+1,96 % 1T) mit +3,07 % auf die Position (Einstieg 1.442,26, ca. 4 % vom Equity). Der Kurs liegt über dem SMA10 (1.439), der RSI von 37,2 ist noch niedrig, und das Tief bei 1.328 hält. Der Widerst",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-14 03:27",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 9,2 % vom Equity) liegt bei +3,52 % (Durchschnittseinstieg 46.103, Kurs 47.725), nachdem ich gestern nachgekauft habe. Der Kurs liegt über dem SMA10 (47.120). Die letzten Schlusskurse laufen eng zwische",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-14 03:27",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 4 % vom Equity) liegt bei +2,43 % (Einstieg 1.442,26, Kurs 1.477,33). Der Kurs liegt über dem SMA10 (1.444). Die Schlusskurse steigen seit Tagen leicht (1.447 → 1.476), der RSI von 35,3 ist noch niedrig",
       "ausgefuehrt": "nichts getan"
     }
   ],

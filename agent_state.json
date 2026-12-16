@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 97900,
-  "tokens_out": 56296,
+  "tokens_in": 102126,
+  "tokens_out": 59512,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -633,9 +633,44 @@
       "aktion": "hold",
       "begruendung": "Die Position (ca. 3,8 % vom Equity) liegt bei -3,1 % (Einstieg 1.442,26, Kurs 1.397,6). Der Kurs liegt unter dem SMA10 (1.436) und dem SMA30 (1.574), das 30-Tage-Tief von 1.328 ist ca. 5 % entfernt. Die letzten Schlussku",
       "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-16 18:55",
+      "symbol": "GLD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 8,3 % vom Equity) steht bei -0,4 % (Einstieg 333,16, Kurs 331,79) und ist praktisch auf Break-even. Der Kurs liegt unter SMA10 (341,86) und SMA30 (346,23), der 1T-Verlust beträgt -2,17 %. Der RSI von 53",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-16 18:55",
+      "symbol": "BTC/USD",
+      "aktion": "sell",
+      "begruendung": "Meine Kaufthese beruhte auf höheren Tiefs über 43.021. Dieses Tief ist jetzt mit 42.790 gebrochen, BTC steht bei 42.802 und damit auf dem 30-Tage-Tief (42.790). Die Position liegt bei -7,17 % (Einstieg 46.107, ca. 8,4 % ",
+      "ausgefuehrt": "Verkauf filled"
+    },
+    {
+      "zeit": "2026-12-16 18:55",
+      "symbol": "ETH/USD",
+      "aktion": "sell",
+      "begruendung": "Die Position (ca. 3,6 % vom Equity) liegt bei -8,7 % (Einstieg 1.442,26, Kurs 1.316,85). Das 30-Tage-Tief von 1.328, auf dessen Halten ich gesetzt hatte, ist gebrochen (neues Tief 1.315,47). Der Kurs liegt unter SMA10 (1",
+      "ausgefuehrt": "Verkauf filled"
+    },
+    {
+      "zeit": "2026-12-16 18:55",
+      "symbol": "TSLA",
+      "aktion": "hold",
+      "begruendung": "Heute wurde der Stop-Loss ausgelöst, es gibt keine Position mehr. Ein sofortiger Wiedereinstieg wäre Rache-Trading. Der Kurs von 361,93 liegt unter SMA10 (370,43) und SMA30 (380,18), 30T -9,11 %. Der RSI von 43,7 ist neu",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-16 18:55",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "Keine Position. NVDA steht bei 120,10, 30T -41,89 %, 7T -8,2 %, der RSI von 23,8 ist extrem überverkauft. Der Kurs liegt aber weit unter SMA10 (129,82) und SMA30 (151,09) und direkt am 30-Tage-Tief (119,22). Die Nachrich",
+      "ausgefuehrt": "nichts getan"
     }
   ],
-  "trades_today": 1,
+  "trades_today": 4,
   "last_summary": "2026-12-08",
   "equity_last_summary": 97579.24
 }

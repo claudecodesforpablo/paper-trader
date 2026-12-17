@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 102126,
-  "tokens_out": 59512,
+  "tokens_in": 105068,
+  "tokens_out": 60885,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -667,6 +667,20 @@
       "symbol": "NVDA",
       "aktion": "hold",
       "begruendung": "Keine Position. NVDA steht bei 120,10, 30T -41,89 %, 7T -8,2 %, der RSI von 23,8 ist extrem überverkauft. Der Kurs liegt aber weit unter SMA10 (129,82) und SMA30 (151,09) und direkt am 30-Tage-Tief (119,22). Die Nachrich",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-17 01:53",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. Der Kurs von 44.340 liegt unter SMA10 (46.494) und weit unter SMA30 (53.463), 7T -5,5 %, 30T -31,7 %. Der Kurs ist nur ca. 3 % über dem 30-Tage-Tief (43.021). Die Schlusskurse bilden Tiefs und sinken weit",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-17 01:53",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. Der Kurs von 1.363 liegt unter SMA10 (1.425) und SMA30 (1.557), 7T -5,5 %, 30T -25,0 %. Das 30-Tage-Tief 1.328 ist nur ca. 2,6 % entfernt, die letzten Schlusskurse sinken (1.383, 1.379, 1.359, 1.368). Mei",
       "ausgefuehrt": "nichts getan"
     }
   ],

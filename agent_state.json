@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 105068,
-  "tokens_out": 60885,
+  "tokens_in": 108025,
+  "tokens_out": 61984,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -681,6 +681,20 @@
       "symbol": "ETH/USD",
       "aktion": "hold",
       "begruendung": "Keine Position. Der Kurs von 1.363 liegt unter SMA10 (1.425) und SMA30 (1.557), 7T -5,5 %, 30T -25,0 %. Das 30-Tage-Tief 1.328 ist nur ca. 2,6 % entfernt, die letzten Schlusskurse sinken (1.383, 1.379, 1.359, 1.368). Mei",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-17 15:16",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. Der Kurs von 45.327 liegt unter dem SMA30 (53.498), aber knapp unter dem SMA10 (46.597). 30T -30,1 %, 7T -3,3 %, RSI 36,1 ist schwach, aber nicht extrem überverkauft. Der heutige Anstieg von +3,1 % ist nu",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-17 15:16",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. ETH steht bei 1.443,8 mit +6,4 % an einem Tag und liegt knapp über dem SMA10 (1.432,85), aber klar unter dem SMA30 (1.560). 7T -0,1 %, 30T -20,7 %, RSI 39,3. Gestern bin ich bei 1.316,85 ausgestiegen, der",
       "ausgefuehrt": "nichts getan"
     }
   ],

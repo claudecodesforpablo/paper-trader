@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 108025,
-  "tokens_out": 61984,
+  "tokens_in": 112199,
+  "tokens_out": 64360,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -696,9 +696,44 @@
       "aktion": "hold",
       "begruendung": "Keine Position. ETH steht bei 1.443,8 mit +6,4 % an einem Tag und liegt knapp über dem SMA10 (1.432,85), aber klar unter dem SMA30 (1.560). 7T -0,1 %, 30T -20,7 %, RSI 39,3. Gestern bin ich bei 1.316,85 ausgestiegen, der",
       "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-17 20:42",
+      "symbol": "GLD",
+      "aktion": "hold",
+      "begruendung": "Die Position (ca. 8,5 % vom Equity, 24 Stück) liegt bei +2,04 % (Einstieg 333,16, Kurs 340,0). Der RSI von 54,3 ist neutral. Der Kurs liegt knapp unter SMA10 (341,92) und SMA30 (345,26), 7T -1,4 %, 30T -8,7 %. Die letzte",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-17 20:42",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. BTC steht bei 45.902 (+4,4 % an einem Tag), bleibt aber unter SMA10 (46.653) und weit unter SMA30 (53.517). 30T -29,3 %, 7T -2,1 %, RSI 37,4. Das 30-Tage-Tief von 43.021 ist nur ca. 6 % entfernt. Gestern ",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-17 20:42",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. ETH steht bei 1.482 (+9,4 % an einem Tag) und liegt jetzt über SMA10 (1.437), aber klar unter SMA30 (1.561). 7T +2,7 %, 30T -18,4 %, RSI 42,3. Der Tagesanstieg ist stark, aber ein einzelner Impuls nach de",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-17 20:42",
+      "symbol": "TSLA",
+      "aktion": "hold",
+      "begruendung": "Keine Position. TSLA steht bei 373,23 (+2,7 % 1T, +2,4 % 7T, 30T -3,1 %), über SMA10 (365,44), aber unter SMA30 (379,83). Der RSI von 39,8 ist schwach, aber nicht extrem. Der Kurs hat sich vom Tief 343,55 um ca. 8,6 % er",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-17 20:42",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "Keine Position. NVDA hat +11,7 % an einem Tag auf 137,60 gemacht, 30T aber -31,4 % und RSI 40,8. Das 30-Tage-Tief von 119,22 wurde vor 2 Tagen berührt, der Rebound ist deutlich. Der Kurs liegt aber über SMA10 (128,82) un",
+      "ausgefuehrt": "nichts getan"
     }
   ],
-  "trades_today": 4,
-  "last_summary": "2026-12-08",
-  "equity_last_summary": 97579.24
+  "trades_today": 0,
+  "last_summary": "2026-12-17",
+  "equity_last_summary": 96112.67
 }

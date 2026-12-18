@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 118129,
-  "tokens_out": 66439,
+  "tokens_in": 122294,
+  "tokens_out": 69384,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -759,9 +759,44 @@
       "aktion": "hold",
       "begruendung": "Keine Position. ETH steht bei 1.425,7 (1T -0,47 %, 7T -1,39 %, 30T -19,5 %), knapp unter SMA10 (1.431,84) und klar unter SMA30 (1.548,22). Der RSI von 51,4 ist neutral. ETH pendelt seit Tagen zwischen ca. 1.380 und 1.450",
       "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-18 20:43",
+      "symbol": "GLD",
+      "aktion": "hold",
+      "begruendung": "Die Position (24,0 Stück, Einstieg 333,16) liegt bei +0,47 % und ist mit ca. 8 % vom Equity klein. Der Kurs von 334,65 liegt unter SMA10 (340,6) und SMA30 (343,87). 7T -5,1 % und 30T -10,9 % zeigen einen schwachen Trend,",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-18 20:43",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. BTC steht bei 45.717 (1T +2,1 %, 7T -2,6 %, 30T -27,4 %). Der Kurs liegt knapp unter SMA10 (46.382) und weit unter SMA30 (52.903). Der RSI von 50,7 ist neutral. Die Schlusskurse pendeln seit Tagen zwische",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-18 20:43",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. ETH steht bei 1.499,85 (1T +4,6 %, 7T +3,6 %, 30T -15,4 %) und damit über SMA10 (1.439), aber noch unter SMA30 (1.551). Der RSI von 57 ist neutral bis leicht positiv. Dieselbe Erholung wurde gestern bei c",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-18 20:43",
+      "symbol": "TSLA",
+      "aktion": "buy",
+      "begruendung": "TSLA steht bei 388,76 (1T +3,4 %, 7T +11,4 %, 30T +13,2 %) und liegt erstmals wieder über SMA10 (363,52) und SMA30 (381,43). Seit dem Tief von 347,77 gibt es eine Serie höherer Schlusskurse (362, 366, 364, 376, 389). Das",
+      "ausgefuehrt": "Kauf filled"
+    },
+    {
+      "zeit": "2026-12-18 20:43",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "Keine Position. NVDA steht bei 139,25 (1T +1,1 %, 7T +4,8 %, 30T -23,3 %) und liegt über SMA10 (128,91), aber klar unter SMA30 (147,7). Der RSI von 40,9 ist schwach. Der Rebound vom Tief 119,22 beträgt bereits ca. 17 %. ",
+      "ausgefuehrt": "nichts getan"
     }
   ],
   "trades_today": 0,
-  "last_summary": "2026-12-17",
-  "equity_last_summary": 96112.67
+  "last_summary": "2026-12-18",
+  "equity_last_summary": 95985.86
 }

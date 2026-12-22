@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 153135,
-  "tokens_out": 83153,
+  "tokens_in": 157403,
+  "tokens_out": 86428,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -955,9 +955,44 @@
       "aktion": "hold",
       "begruendung": "Die Position (4,82 Stück, Einstieg 1.561,10) liegt bei -4,97 %, der Stop-Loss bei ca. 1.405 ist gut 5 % entfernt. ETH steht bei 1.483,5 (1T -4,06 %, 7T +6,83 %) und damit noch über SMA10 (1.458), aber unter SMA30 (1.535)",
       "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-22 15:56",
+      "symbol": "GLD",
+      "aktion": "hold",
+      "begruendung": "Die Position (24,01 Stück, Einstieg 333,16) liegt bei -0,83 %, also fast auf Einstand. Der Kurs von 330,3 liegt unter SMA10 (337,6) und SMA30 (340,8), der 30T-Trend ist mit -13,0 % negativ. Der RSI von 46 ist neutral, de",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-22 15:56",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. BTC steht bei 45.346 (1T +0,78 %, 7T +2,5 %, 30T -25,9 %) und liegt unter SMA30 (50.963), knapp unter SMA10 (45.575). Der RSI von 44 ist schwach, aber nicht überverkauft. Der Kurs pendelt seit Tagen zwisc",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-22 15:56",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Die Position (4,82 Stück, Einstieg 1.561,10) liegt bei -5,78 %. ETH steht bei 1.471 (1T -1,0 %, 7T +6,65 %), knapp über SMA10 (1.460) und unter SMA30 (1.527). Der RSI von 53,7 ist neutral. Die Schlusskurse fallen seit de",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-22 15:56",
+      "symbol": "TSLA",
+      "aktion": "buy",
+      "begruendung": "Die Position (19,75 Stück, Einstieg 388,76) liegt bei -0,38 %. Der Kurs von 387,2 liegt über SMA10 (368,6) und SMA30 (383,0), der 7T-Trend beträgt +11 %. Der RSI von 36,1 ist niedrig, weil der Absturz von 424 auf 348 noc",
+      "ausgefuehrt": "Kauf filled"
+    },
+    {
+      "zeit": "2026-12-22 15:56",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "Die Position (47,22 Stück, Einstieg 141,69) liegt bei -4,29 %. Der Kurs von 135,6 liegt über SMA10 (130,8), aber unter SMA30 (144,8), der 1T-Trend ist mit -4,1 % schwach, der 30T-Trend mit -24 % klar negativ. Der RSI von",
+      "ausgefuehrt": "nichts getan"
     }
   ],
-  "trades_today": 1,
+  "trades_today": 2,
   "last_summary": "2026-12-20",
   "equity_last_summary": 95996.9
 }

@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 168907,
-  "tokens_out": 93663,
+  "tokens_in": 173176,
+  "tokens_out": 95976,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -1074,9 +1074,44 @@
       "aktion": "hold",
       "begruendung": "Die Position (47,22 Stück, Einstieg 141,69) liegt bei -3,89 %. Das ist besser als die -4,64 % von gestern Abend. Der Kurs von 136,18 liegt über SMA10 (131,03) und unter SMA30 (143,71). Der 7T-Trend beträgt +10,2 %, der 3",
       "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-23 21:37",
+      "symbol": "GLD",
+      "aktion": "hold",
+      "begruendung": "Die Position (24,01 Stück, Einstieg 333,16) liegt bei -0,53 %, also fast am Einstand. Der Kurs von 331,39 liegt unter SMA10 (335,41) und SMA30 (339,54). Der 30T-Trend beträgt -10,3 %, der 7T-Trend -1,2 %. Der RSI von 40,",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-23 21:37",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. BTC steht bei 47.144 (1T -1,66 %, 7T +7,26 %, 30T -22,91 %). Der Kurs liegt über SMA10 (45.798), aber klar unter SMA30 (50.583). Der RSI von 40,3 ist schwach. Die Schlusskurse pendeln seit Tagen seitwärts",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-23 21:37",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Die Position (4,82 Stück, Einstieg 1.561,10) liegt bei -2,81 %, besser als die -4,31 % vom Nachmittag. ETH steht bei 1.517 (1T -1,68 %, 7T +11,79 %, 30T -11,11 %), über SMA10 (1.472) und knapp unter SMA30 (1.523). Der RS",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-23 21:37",
+      "symbol": "TSLA",
+      "aktion": "hold",
+      "begruendung": "Die Position (32,01 Stück, Einstieg 388,48) liegt bei +1,4 %. Der Kurs von 393,97 liegt über SMA10 (373,58) und SMA30 (383,64). Der 7T-Trend beträgt +8,69 %, der 30T-Trend +3,74 %. TSLA ist das stärkste Symbol im Portfol",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-23 21:37",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "Die Position (47,22 Stück, Einstieg 141,69) liegt bei -1,29 %, deutlich besser als die -4,64 % von gestern. Der Kurs von 139,87 liegt über SMA10 (131,39), aber unter SMA30 (143,83). Der 1T-Trend beträgt +3,63 %, der 7T-T",
+      "ausgefuehrt": "nichts getan"
     }
   ],
   "trades_today": 0,
-  "last_summary": "2026-12-22",
-  "equity_last_summary": 95340.58
+  "last_summary": "2026-12-23",
+  "equity_last_summary": 95768.8
 }

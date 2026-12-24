@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 173176,
-  "tokens_out": 95976,
+  "tokens_in": 176145,
+  "tokens_out": 97021,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -1108,6 +1108,20 @@
       "symbol": "NVDA",
       "aktion": "hold",
       "begruendung": "Die Position (47,22 Stück, Einstieg 141,69) liegt bei -1,29 %, deutlich besser als die -4,64 % von gestern. Der Kurs von 139,87 liegt über SMA10 (131,39), aber unter SMA30 (143,83). Der 1T-Trend beträgt +3,63 %, der 7T-T",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-24 04:12",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. BTC steht bei 47.101 (1T +0,13 %, 7T +5,13 %, 30T -21,22 %). Der Kurs liegt über SMA10 (45.918), aber klar unter SMA30 (50.155). Der RSI von 50,7 ist neutral. Die letzten 15 Schlusskurse pendeln zwischen ",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-24 04:12",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Die Position (4,82 Stück, Einstieg 1.561,10) liegt bei -1,98 %, besser als die -2,81 % vom Abend und die -4,31 % vom Nachmittag. ETH steht bei 1.530 (1T +0,36 %, 7T +6,58 %, 30T -8,81 %) und liegt über SMA10 (1.488) und ",
       "ausgefuehrt": "nichts getan"
     }
   ],

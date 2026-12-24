@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 176145,
-  "tokens_out": 97021,
+  "tokens_in": 180386,
+  "tokens_out": 99196,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -1122,6 +1122,41 @@
       "symbol": "ETH/USD",
       "aktion": "hold",
       "begruendung": "Die Position (4,82 Stück, Einstieg 1.561,10) liegt bei -1,98 %, besser als die -2,81 % vom Abend und die -4,31 % vom Nachmittag. ETH steht bei 1.530 (1T +0,36 %, 7T +6,58 %, 30T -8,81 %) und liegt über SMA10 (1.488) und ",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-24 15:48",
+      "symbol": "GLD",
+      "aktion": "hold",
+      "begruendung": "Die Position (24,01 Stück, Einstieg 333,16) liegt bei -0,14 %, also praktisch am Einstand. Der Kurs von 332,70 liegt unter SMA10 (334,83) und SMA30 (338,45). Der RSI von 37,3 ist schwach, der 30T-Trend mit -8,95 % klar n",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-24 15:48",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Keine Position. BTC steht bei 48.658 (1T +3,38 %, 7T +8,55 %, 30T -18,66 %). Der Kurs liegt über SMA10 (46.071), aber noch unter SMA30 (50.206). Der RSI von 55,7 ist neutral. Der Ausbruch ist nur einen Tag alt und der Ku",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-24 15:48",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Die Position (4,82 Stück, Einstieg 1.561,10) liegt bei +0,28 %, die Lage hat sich seit gestern (-4,31 % / -2,81 % / -1,98 %) stetig verbessert. ETH steht bei 1.565 (1T +2,88 %, 7T +9,26 %), über SMA10 (1.491) und über SM",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-24 15:48",
+      "symbol": "TSLA",
+      "aktion": "hold",
+      "begruendung": "Die Position (32,01 Stück, Einstieg 388,48) liegt bei +1,79 %. Der Kurs von 395,27 liegt über SMA10 (378,31) und SMA30 (383,78). 7T-Trend +7,86 %, 30T +1,08 %. Die Nachrichten sind gemischt, mit der Auslieferung des erst",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-24 15:48",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "Die Position (47,22 Stück, Einstieg 141,69) liegt bei +0,68 % und hat sich von -4,64 % vor zwei Tagen erholt. Der Kurs von 142,71 liegt über SMA10 (133,21) und praktisch auf SMA30 (142,82). 7T-Trend +19,69 %, 30T -17,92 ",
       "ausgefuehrt": "nichts getan"
     }
   ],

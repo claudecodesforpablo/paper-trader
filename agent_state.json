@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 207294,
-  "tokens_out": 109491,
+  "tokens_in": 210316,
+  "tokens_out": 110997,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -1284,9 +1284,23 @@
       "aktion": "hold",
       "begruendung": "Die Position (4,82 Stück, Einstieg 1.561,10) liegt bei +2,2 %. ETH steht bei 1.595 (1T +1,03 %, 7T +3,5 %, 30T -4,01 %) über SMA10 (1.549) und SMA30 (1.510). Der RSI von 61,2 zeigt Aufwärtsmomentum ohne Überhitzung. Die ",
       "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-27 20:40",
+      "symbol": "BTC/USD",
+      "aktion": "buy",
+      "begruendung": "Keine Position. BTC bricht nach mehreren Tagen direkt an der SMA30 nun darüber aus (Kurs 50.148 gegenüber SMA30 49.178). Die SMA10 liegt mit 47.763 klar darunter, der RSI von 57,6 ist neutral bis leicht positiv. Die letz",
+      "ausgefuehrt": "Kauf filled"
+    },
+    {
+      "zeit": "2026-12-27 20:40",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Die Position (4,82 Stück, Einstieg 1.561,10) liegt bei +3,0 %. ETH steht bei 1.608 über SMA10 (1.551) und SMA30 (1.511). Der RSI von 62 zeigt Aufwärtsmomentum ohne Überhitzung, und 1T +1,84 % sowie 7T +4,33 % bestätigen ",
+      "ausgefuehrt": "nichts getan"
     }
   ],
   "trades_today": 0,
-  "last_summary": "2026-12-26",
-  "equity_last_summary": 96143.8
+  "last_summary": "2026-12-27",
+  "equity_last_summary": 96280.28
 }

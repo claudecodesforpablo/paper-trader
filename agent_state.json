@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 213367,
-  "tokens_out": 112542,
+  "tokens_in": 217649,
+  "tokens_out": 114618,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -1311,6 +1311,41 @@
       "symbol": "ETH/USD",
       "aktion": "hold",
       "begruendung": "Die Position (4,82 Stück, Einstieg 1.561,10) liegt bei -0,32 %, nach +3 % gestern. ETH steht bei 1.556 und damit über der SMA10 (1.552) und klar über der SMA30 (1.507). Der RSI von 68,2 ist hoch, aber noch nicht überhitz",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-28 18:41",
+      "symbol": "GLD",
+      "aktion": "hold",
+      "begruendung": "Position (24,01 Stück, Einstieg 333,16) liegt bei -1,4 %. GLD steht bei 328,43 und damit unter SMA10 (333,6) und SMA30 (337,56). Der 30-Tage-Trend ist mit -7,45 % klar negativ. Der RSI von 35,1 ist schwach, aber noch nic",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-28 18:41",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "Position (0,1878 Stück, Einstieg 50.165) liegt bei -3,17 %. BTC steht bei 48.573 knapp unter der SMA30 (48.789), aber über der SMA10 (47.960). Der RSI von 59,6 ist neutral, 7T +7,93 %. Der Kauf gestern war ein SMA30-Ausb",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-28 18:41",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "Position (4,82 Stück, Einstieg 1.561,10) liegt bei -0,99 %. ETH steht bei 1.545,7 knapp unter der SMA10 (1.550,5), aber klar über der SMA30 (1.506). Der RSI ist von 68 auf 66,1 zurückgekommen, also etwas abgekühlt. 7T +3",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-28 18:41",
+      "symbol": "TSLA",
+      "aktion": "hold",
+      "begruendung": "Position (32,0 Stück, Einstieg 388,48) liegt bei -1,46 %. TSLA steht bei 382,78 und damit genau zwischen SMA10 (381,52) und SMA30 (383,24). Der RSI von 58,4 ist neutral, 7T +5,3 %. Die Nachrichten (Cybercab-Auslieferung,",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-28 18:41",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "Position (47,22 Stück, Einstieg 141,69) liegt bei -1,07 %. NVDA steht bei 140,16 über der SMA10 (134,41), knapp unter der SMA30 (141,93). Der RSI von 58 ist neutral, 7T +13,9 % nach der Erholung vom Tief bei 119,22. Die ",
       "ausgefuehrt": "nichts getan"
     }
   ],

@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 230826,
-  "tokens_out": 120353,
+  "tokens_in": 235050,
+  "tokens_out": 123047,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -1424,9 +1424,44 @@
       "aktion": "hold",
       "begruendung": "Die Position (4,82 Stück, Einstieg 1.561,10) liegt bei -1,04 %, also nahe am Einstand. ETH steht bei 1.544,8, knapp unter SMA10 (1.551) und klar über SMA30 (1.499), die Struktur bleibt intakt. Der RSI von 69,2 liegt an d",
       "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-30 16:02",
+      "symbol": "GLD",
+      "aktion": "buy",
+      "begruendung": "GLD fällt seit Wochen (30T -7,75 %, Kurs 325,4 unter SMA10 331,2 und SMA30 335,6) und steht mit RSI 25,6 stark überverkauft nahe am 30-Tage-Tief von 322,98. Die Position liegt bei -2,33 %. Ich setze auf eine technische G",
+      "ausgefuehrt": "Kauf filled"
+    },
+    {
+      "zeit": "2026-12-30 16:02",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "BTC steht bei 49.060 und damit über SMA10 (48.365) und SMA30 (48.057). Der RSI von 67,2 ist erhöht, aber noch nicht extrem. Die Position liegt bei -2,2 % (Einstieg 50.165) und ist weit vom Stop-Loss entfernt. Der 30-Tage",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-30 16:02",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "ETH steht bei 1.582,9 und liegt damit +1,4 % über dem Einstieg (1.561). Der Kurs liegt über SMA10 (1.555) und klar über SMA30 (1.501). Der RSI von 71,5 ist überkauft, deshalb kaufe ich nach dem Tagesplus von 3,15 % nicht",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-30 16:02",
+      "symbol": "TSLA",
+      "aktion": "hold",
+      "begruendung": "TSLA steht bei 387,5 und damit praktisch auf dem Einstand (-0,29 %). Der Kurs liegt über SMA10 (386,1) und SMA30 (383,4). Der RSI von 77,2 ist überkauft, 7T -1,66 %. Die Nachrichten sind gemischt: NHTSA-Untersuchung zu d",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-30 16:02",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "NVDA steht bei 138,6 und damit -2,17 % unter dem Einstieg (141,69). Der Kurs liegt knapp über SMA10 (138,2) und unter SMA30 (140,65), der RSI von 55,1 ist neutral. Die Erholung vom Tief bei 119,22 hält, die Nachrichten s",
+      "ausgefuehrt": "nichts getan"
     }
   ],
-  "trades_today": 0,
+  "trades_today": 1,
   "last_summary": "2026-12-29",
   "equity_last_summary": 94932.77
 }

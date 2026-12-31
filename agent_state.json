@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 245237,
-  "tokens_out": 128642,
+  "tokens_in": 248208,
+  "tokens_out": 130174,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -1522,9 +1522,23 @@
       "aktion": "hold",
       "begruendung": "NVDA steht bei 136,24 und damit -3,84 % unter dem Einstieg (141,69). Der Kurs liegt unter SMA10 (139,29) und SMA30 (139,94), der 7-Tage-Trend ist mit -3,69 % negativ. Der RSI von 60,5 ist neutral. Die Nachrichten (B300-S",
       "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-31 23:37",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "BTC steht bei 49.500 und damit 1,33 % unter dem Einstieg (50.165). Der Kurs liegt aber über SMA10 (48.904) und SMA30 (47.748), und die Schlusskurse steigen seit ca. 44.770. Der RSI von 65,4 ist erhöht, aber nicht extrem.",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-31 23:37",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "ETH steht bei 1.603 und liegt +2,71 % über dem Einstieg (1.561). Der Kurs liegt über SMA10 (1.568) und klar über SMA30 (1.499), und die 7-Tage-Performance beträgt +2,8 %. Der RSI von 68 ist hoch, und das 30-Tage-Hoch bei",
+      "ausgefuehrt": "nichts getan"
     }
   ],
-  "trades_today": 1,
-  "last_summary": "2026-12-29",
-  "equity_last_summary": 94932.77
+  "trades_today": 0,
+  "last_summary": "2026-12-31",
+  "equity_last_summary": 95593.54
 }

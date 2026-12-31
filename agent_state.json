@@ -1,8 +1,8 @@
 {
   "started": "2026-11-30T17:16:54.330221",
   "start_equity": 100000.0,
-  "tokens_in": 240983,
-  "tokens_out": 126199,
+  "tokens_in": 245237,
+  "tokens_out": 128642,
   "history": [
     {
       "zeit": "2026-11-30 17:17",
@@ -1486,6 +1486,41 @@
       "symbol": "ETH/USD",
       "aktion": "hold",
       "begruendung": "ETH steht bei 1.638,8 und damit +4,98 % über dem Einstieg (1.561,10). Der Kurs liegt klar über SMA10 (1.572) und SMA30 (1.500). Er steht direkt am 30-Tage-Hoch von 1.645, und der Tagesgewinn von 3,11 % ist groß. Der RSI ",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-31 16:14",
+      "symbol": "GLD",
+      "aktion": "hold",
+      "begruendung": "GLD steht bei 328,25 und liegt unter SMA10 (330,16) und SMA30 (334,71). Der 30-Tage-Trend ist mit -6,88 % klar negativ, der RSI von 39,6 ist aber schwach und nahe überverkauft. Die Position liegt bei nur -0,72 % (Einstie",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-31 16:14",
+      "symbol": "BTC/USD",
+      "aktion": "hold",
+      "begruendung": "BTC steht bei 50.474 und damit über SMA10 (48.997) und SMA30 (47.779). Die Schlusskurse steigen von 44.770 auf rund 50.400, die Position liegt bei +0,62 % (Einstieg 50.165). Der RSI von 68,4 ist erhöht, und der 30-Tage-T",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-31 16:14",
+      "symbol": "ETH/USD",
+      "aktion": "hold",
+      "begruendung": "ETH steht bei 1.632,4 und liegt +4,57 % über dem Einstieg (1.561,10). Der Kurs liegt klar über SMA10 (1.570) und SMA30 (1.500), mit +4,34 % in 7 Tagen. Der RSI von 69,6 ist hoch und der Kurs steht direkt unter dem 30-Tag",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-31 16:14",
+      "symbol": "TSLA",
+      "aktion": "hold",
+      "begruendung": "TSLA steht bei 387,82 und damit praktisch auf dem Einstand (-0,17 %, Einstieg 388,48). Der Kurs liegt knapp unter SMA10 (388,53) und über SMA30 (383,64). Der RSI von 78,9 ist stark überkauft, was gegen einen Nachkauf spr",
+      "ausgefuehrt": "nichts getan"
+    },
+    {
+      "zeit": "2026-12-31 16:14",
+      "symbol": "NVDA",
+      "aktion": "hold",
+      "begruendung": "NVDA steht bei 136,24 und damit -3,84 % unter dem Einstieg (141,69). Der Kurs liegt unter SMA10 (139,29) und SMA30 (139,94), der 7-Tage-Trend ist mit -3,69 % negativ. Der RSI von 60,5 ist neutral. Die Nachrichten (B300-S",
       "ausgefuehrt": "nichts getan"
     }
   ],
